@@ -6,7 +6,8 @@
 [![AZ-305](https://img.shields.io/badge/Azure-AZ--305-0078D4?style=flat-square&logo=microsoftazure)](https://learn.microsoft.com/en-us/credentials/certifications/azure-solutions-architect/)
 [![AZ-104](https://img.shields.io/badge/Azure-AZ--104-0078D4?style=flat-square&logo=microsoftazure)](https://learn.microsoft.com/en-us/credentials/certifications/azure-administrator/)
 [![AZ-900](https://img.shields.io/badge/Azure-AZ--900-0078D4?style=flat-square&logo=microsoftazure)](https://learn.microsoft.com/en-us/credentials/certifications/azure-fundamentals/)
-[![AI-900](https://img.shields.io/badge/AI-AI--900%20%7C%20AI--103-5C2D91?style=flat-square)](https://learn.microsoft.com/en-us/credentials/certifications/azure-ai-fundamentals/)
+[![AI-900](https://img.shields.io/badge/Azure%20AI-AI--900-5C2D91?style=flat-square)](https://learn.microsoft.com/en-us/credentials/certifications/azure-ai-fundamentals/)
+[![AI-103](https://img.shields.io/badge/Azure%20AI-AI--103%20%2F%20AI%20Apps%20%26%20Agents-5C2D91?style=flat-square)](https://learn.microsoft.com/en-us/credentials/certifications/azure-ai-apps-and-agents-developer-associate/?practice-assessment-type=certification)
 
 **8+ years of training & advisory experience** across offensive/defensive security, Microsoft Azure architecture, GRC, and AI security. I turn complex security controls into **lab-verified playbooks, sanitized reference repos, and enterprise bootcamps**.
 
@@ -42,7 +43,7 @@
 - **Microsoft Certified Trainer (MCT)** — [Official Program](https://learn.microsoft.com/en-us/credentials/certifications/mct-certification)
 - **Certified Ethical Hacker (CEH v13)** — EC-Council
 - **Microsoft Azure:** [AZ-305](https://learn.microsoft.com/en-us/credentials/certifications/azure-solutions-architect/), [AZ-104](https://learn.microsoft.com/en-us/credentials/certifications/azure-administrator/), [AZ-900](https://learn.microsoft.com/en-us/credentials/certifications/azure-fundamentals/)
-- **Microsoft AI:** [AI-900](https://learn.microsoft.com/en-us/credentials/certifications/azure-ai-fundamentals/), AI-103
+- **Microsoft AI:** [AI-900](https://learn.microsoft.com/en-us/credentials/certifications/azure-ai-fundamentals/), [AI-103 / Azure AI Apps & Agents Developer Associate](https://learn.microsoft.com/en-us/credentials/certifications/azure-ai-apps-and-agents-developer-associate/?practice-assessment-type=certification)
 - **Executive PG Certification in Cybersecurity & Ethical Hacking** — IIT Roorkee iHUB DivyaSampark
 - **Master of Computer Applications (MCA)** — IGNOU
 
