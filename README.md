@@ -3,12 +3,14 @@
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Profile-0A66C2?style=flat-square&logo=linkedin)](https://www.linkedin.com/in/azure-security-trainer/)
 [![Email](https://img.shields.io/badge/Email-Contact-D14836?style=flat-square&logo=gmail)](mailto:shubhamshukla1445951@gmail.com)
-[![Azure](https://img.shields.io/badge/Azure-AZ--305%20%7C%20AZ--104%20%7C%20AZ--900-0078D4?style=flat-square&logo=microsoftazure)](https://learn.microsoft.com/)
-[![AI](https://img.shields.io/badge/Microsoft%20AI-AI--900%20%7C%20AI--103-5C2D91?style=flat-square)](https://learn.microsoft.com/)
+[![AZ-305](https://img.shields.io/badge/Azure-AZ--305-0078D4?style=flat-square&logo=microsoftazure)](https://learn.microsoft.com/en-us/credentials/certifications/azure-solutions-architect/)
+[![AZ-104](https://img.shields.io/badge/Azure-AZ--104-0078D4?style=flat-square&logo=microsoftazure)](https://learn.microsoft.com/en-us/credentials/certifications/azure-administrator/)
+[![AZ-900](https://img.shields.io/badge/Azure-AZ--900-0078D4?style=flat-square&logo=microsoftazure)](https://learn.microsoft.com/en-us/credentials/certifications/azure-fundamentals/)
+[![AI-900](https://img.shields.io/badge/AI-AI--900%20%7C%20AI--103-5C2D91?style=flat-square)](https://learn.microsoft.com/en-us/credentials/certifications/azure-ai-fundamentals/)
 
 **8+ years of training & advisory experience** across offensive/defensive security, Microsoft Azure architecture, GRC, and AI security. I turn complex security controls into **lab-verified playbooks, sanitized reference repos, and enterprise bootcamps**.
 
-[VAPT Playbook](https://github.com/shubham-shukla-Cyber/vapt-methodology-checklists) • [Azure Labs (XtremeLabs)](https://github.com/shubham-shukla-Cyber/azure-security-labs-xtremelabs) • [Connect](#🤝-9310283703)
+[VAPT Playbook](https://github.com/shubham-shukla-Cyber/vapt-methodology-checklists) • [Azure Labs (XtremeLabs)](https://github.com/shubham-shukla-Cyber/azure-security-labs-xtremelabs) • [Connect](#connect)
 
 ---
 
@@ -37,10 +39,10 @@
 ---
 
 ### 🎓 Certifications & Education
-- **Microsoft Certified Trainer (MCT)**
+- **Microsoft Certified Trainer (MCT)** — [Official Program](https://learn.microsoft.com/en-us/credentials/certifications/mct-certification)
 - **Certified Ethical Hacker (CEH v13)** — EC-Council
-- **Microsoft Azure:** AZ-305 (Solutions Architect Expert), AZ-104, AZ-900
-- **Microsoft AI:** AI-900, AI-103
+- **Microsoft Azure:** [AZ-305](https://learn.microsoft.com/en-us/credentials/certifications/azure-solutions-architect/), [AZ-104](https://learn.microsoft.com/en-us/credentials/certifications/azure-administrator/), [AZ-900](https://learn.microsoft.com/en-us/credentials/certifications/azure-fundamentals/)
+- **Microsoft AI:** [AI-900](https://learn.microsoft.com/en-us/credentials/certifications/azure-ai-fundamentals/), AI-103
 - **Executive PG Certification in Cybersecurity & Ethical Hacking** — IIT Roorkee iHUB DivyaSampark
 - **Master of Computer Applications (MCA)** — IGNOU
 
@@ -49,8 +51,7 @@
 ### 🚀 Engagement Modes
 `Corporate Bootcamps` `Certification Enablement` `Lab & Curriculum Design` `VAPT Advisory` `Azure Security Architecture` `SOC/SIEM Workshops` `GRC & Risk Reviews` `AI Security Programs`
 
----
-
+<a id="connect"></a>
 ### 🤝 Connect
 Open for **Senior Trainer roles, corporate & international cohorts, freelance consulting, and lab curriculum partnerships**.
 
