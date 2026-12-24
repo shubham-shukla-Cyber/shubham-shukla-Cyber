@@ -43,7 +43,7 @@ Available for corporate training, freelance consulting, technical workshops, and
 
 - **LinkedIn:** [linkedin.com/in/azure-security-trainer](https://www.linkedin.com/in/azure-security-trainer/)
 - **Email:** [shubhamshukla1445951@gmail.com](mailto:shubhamshukla1445951@gmail.com)
-- **Phone:** +91 9310283703 *(Optional — remove if you prefer avoiding public spam)*
+- **Phone:** +91 9310283703 
 - **Location:** Delhi, India
 
 ---
