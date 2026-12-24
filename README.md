@@ -8,7 +8,7 @@
 
 **8+ years of training & advisory experience** across offensive/defensive security, Microsoft Azure architecture, GRC, and AI security. I turn complex security controls into **lab-verified playbooks, sanitized reference repos, and enterprise bootcamps**.
 
-[VAPT Playbook](https://github.com/shubham-shukla-Cyber/vapt-methodology-checklists) • [Azure Labs (XtremeLabs)](https://github.com/shubham-shukla-Cyber/azure-security-labs-xtremelabs) • [Connect](#🤝-connect)
+[VAPT Playbook](https://github.com/shubham-shukla-Cyber/vapt-methodology-checklists) • [Azure Labs (XtremeLabs)](https://github.com/shubham-shukla-Cyber/azure-security-labs-xtremelabs) • [Connect](#🤝-9310283703)
 
 ---
 
